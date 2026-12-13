@@ -126,6 +126,8 @@ revisión en frío se guarda como dato.
 
 **Notas** — texto libre con sello de fecha automático por entrada.
 
+**Reorientar** — una secuencia corta de tarjetas para recordar lo que tú decidiste recordar: un contacto, una frase, un «si no sé qué hacer». Las escribes en ajustes. Se leen una a una, deslizando o con las flechas, y pensadas para los momentos en que pensar cuesta.
+
 **Historial** — las tres series juntas, sin gráficas, sin comparaciones y sin deltas. El sistema
 registra; la lectura es tuya.
 
@@ -297,8 +299,10 @@ La misma pestaña incluye un selector **claro / auto / oscuro** y un selector **
 (normal / grande). El tema por defecto sigue el del sistema operativo (`prefers-color-scheme`); si
 eliges claro u oscuro explícitamente, la preferencia se guarda por navegador. El tamaño grande hace
 zoom del contenido (no de la barra de navegación) al 118% y también se recuerda por navegador. Estas
-dos preferencias son locales al dispositivo, no viajan en el backup. También en ajustes y en about
-hay un botón "ver introducción" que abre de nuevo la presentación de la app.
+dos preferencias son locales al dispositivo, no viajan en el backup. También en ajustes, al principio,
+hay un bloque *about* plegado (créditos, licencia y enlace de apoyo). Más abajo hay un botón "ver introducción" que abre de nuevo la presentación de la app.
+
+En **ajustes → reorientar · tarjetas** escribes las tarjetas de la pestaña reorientar: un título (40 caracteres como máximo) y un texto (500 como máximo). Se muestran en el orden que les des, en modo *directa* (título y texto visibles) o *voltear* (ves el título y tocas para ver el texto). Antes de tus tarjetas aparecen tres automáticas de solo lectura: fecha y hora, medicación vigente y última calibración. Abrir la pestaña no guarda nada, y la app no reescribe ni comenta el texto. Cada tarjeta puede llevar una imagen: se reduce en el propio navegador (1024 px, JPEG), se le quitan los datos de ubicación de la foto y se guarda dentro de la tarjeta, así que ocupa espacio del navegador, que suele estar limitado a unos 5 MB en total. Las tarjetas viajan en el backup JSON; el modo de presentación es una preferencia del dispositivo y no viaja.
 
 En la sección **datos** de ajustes hay tres botones. *Exportar todo como YAML* concatena las
 calibraciones en un único archivo pensado para lectura externa (por ejemplo, el skill de análisis).
